@@ -1,0 +1,53 @@
+:root {
+  color-scheme: dark light;
+  --bg: #0D1026;
+  --surface: #1B2040;
+  --text: #FFF1DC;
+  --muted: #B4B3CC;
+  --accent: #FFC07A;
+  --rule: #323758;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #FFF8EC;
+    --surface: #F7E9D2;
+    --text: #1C1833;
+    --muted: #5D5872;
+    --accent: #9A4A12;
+    --rule: #E6D6BA;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  padding-inline: 20px;
+}
+main { max-width: 720px; margin: 0 auto; padding-block: 48px 64px; }
+header.brand { display: flex; align-items: center; gap: 10px; margin-bottom: 32px; }
+header.brand a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 20px; letter-spacing: .02em; }
+nav { margin-left: auto; display: flex; gap: 16px; font-size: 14px; flex-wrap: wrap; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--accent); }
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 6px; }
+.updated { color: var(--muted); margin: 0 0 32px; }
+h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--rule); }
+h3 { font-size: 16px; margin: 20px 0 4px; }
+a { color: var(--accent); }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+.callout { background: var(--surface); border-radius: 14px; padding: 16px 18px; margin: 20px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.table-wrap { overflow-x: auto; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+h1, h2 { font-family: Georgia, "Iowan Old Style", serif; font-weight: 600; }
+img.icon { width: 32px; height: 32px; border-radius: 8px; }
+.shots { display: flex; gap: 14px; overflow-x: auto; margin: 28px 0; padding-bottom: 6px; }
+.shots img { height: 420px; width: auto; border-radius: 22px; border: 1px solid var(--rule); flex: none; }
+header.brand nav a { font-size: 15px; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+header.brand nav a:hover { color: var(--accent); }
+@media (max-width: 480px) { header.brand { gap: 8px; } nav { gap: 12px; } header.brand nav a { font-size: 14px; } }
